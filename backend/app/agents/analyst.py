@@ -88,7 +88,7 @@ def analyze(question: str, chunks: List[Dict]) -> str:
             },
         ],
         temperature=0.1,           # very low — we want consistent extraction
-        max_completion_tokens=500,
+        max_completion_tokens=3000,
     )
 
     return response.choices[0].message.content.strip()
